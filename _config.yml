@@ -1,0 +1,13 @@
+# Settings for GitHub Pages. Content lives in _data/bio.yml.
+title: GU Zhan (Sam)
+url: https://dd-consulting.github.io
+baseurl: /About_Sam_GU
+markdown: kramdown
+exclude:
+  - README.md
+  - README copy.md
+defaults:
+  - scope: { path: Talks }
+    values: { layout: item }
+  - scope: { path: Courses }
+    values: { layout: item }

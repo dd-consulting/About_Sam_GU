@@ -1,0 +1,418 @@
+# All content of the website. Change this file and the pages rebuild themselves.
+# Newest talks first. Dates are YYYY-MM-DD. Quote any text that contains a colon.
+# This file is public: no private contact details, student names or unconfirmed clients.
+
+profile:
+  name: GU Zhan (Sam)
+  name_zh: 顾瞻
+  role: Senior Lecturer in Applied Artificial Intelligence
+  unit: Division of Information Technology & Operations Management
+  school: Nanyang Business School, Nanyang Technological University (NTU Singapore)
+  headline: Practical AI for organisations, and for the people who will lead them.
+  intro: >-
+    I work with organisations and academic institutions to put artificial intelligence,
+    data science and intelligent automation to use, and I teach and mentor the next
+    generation of AI enthusiasts and leaders.
+  photo: misc/Sam_Gu_Portrait.jpg
+  description: >-
+    GU Zhan (Sam), Senior Lecturer in Applied Artificial Intelligence at Nanyang Business
+    School, NTU Singapore. Invited talks, courses, research interests and experience.
+  links:
+    - { label: LinkedIn, url: "https://sg.linkedin.com/in/zhan-gu-27a82823", main: true }
+    - { label: NTU profile, url: "https://dr.ntu.edu.sg/cris/rp/rp02466" }
+    - { label: GitHub, url: "https://github.com/dd-consulting" }
+    - { label: YouTube, url: "https://www.youtube.com/@telescopeuser9284" }
+
+expertise:
+  - area: Machine intelligence
+    skills: [Artificial intelligence, Machine learning, Deep learning, Machine reasoning, Genetic algorithms]
+  - area: Generative AI
+    skills: [Generative AI, Large language models, Large multimodal models, Virtual agents]
+  - area: Data and prediction
+    skills: [Data science, Statistical analysis, Predictive modelling, Data governance, Hadoop and Spark]
+  - area: Automation in practice
+    skills: [Intelligent process automation, Edge devices and systems, Assistive technology, Banking and financial services]
+
+research:
+  intro: >-
+    My interests lie where applied AI, data science, intelligent automation, assistive
+    technology and the science of learning meet. I look for work that turns technical
+    methods into usable systems, rigorous evidence and deployable outcomes.
+  areas:
+    - name: Enterprise and industrial AI
+      text: Predictive analytics, anomaly detection, explainable decision support and intelligent automation for mixed operational data.
+    - name: Sensing and medtech analytics
+      text: Sensor interpretation, multimodal analytics and workflow logic, translated into healthcare and engineering use.
+    - name: Assistive technology for neurodiverse and special-needs communities
+      text: Practical AI tools for communication, daily living and caregiver support, including autism-related innovation.
+    - name: Inclusive higher education
+      text: Neurodiversity-aware teaching, assessment and feedback, with human-centred use of AI in real courses.
+  bring:
+    - Problem framing and study design
+    - Data integration and baseline AI and machine-learning pipelines
+    - Prototype analytics, dashboards and workflow tools
+    - Evaluation design for pilot studies
+    - Student project teams, from undergraduate to capstone level
+  open_to: >-
+    Co-authorship, pilot design, capstone and final-year project supervision, grant
+    concepts and early-stage in-kind collaboration. The best starting point is a small,
+    well-scoped pilot that can grow into a publication, a prototype or a grant proposal.
+  publications:
+    - title: Application of data mining techniques to build master plant relationships based on heterogeneous databases
+      detail: Periasamy Karthik Raja, Gu Zhan, Sivaprakasam Gokula Krishnan and Selvaraj Sankar. IEEE Region 10 Conference (TENCON), 2016.
+      url: https://doi.org/10.1109/TENCON.2016.7848002
+
+# Each talk needs: date, title, host, format, topics, summary.
+# Optional: audience, folder (the folder name inside Talks/), links,
+#           feature (a photo in that folder, shown large) with alt text.
+# Topics become the filter buttons. Reuse the existing ones where you can.
+talks:
+  - date: 2025-02-12
+    title: "AI in Education: Empowering the Future"
+    host: National Institute of Education (NIE)
+    format: Workshop
+    topics: [Education]
+    summary: Half-day workshop for faculty and researchers in education, special education and psychology, covering AI basics, tools and ideas for their own fields.
+    folder: 2025-02-12 AI in Education - Empowering the Future, National Institute of Education (NIE)
+    feature: sn002.png
+    alt: Sam presenting beside a lectern and a wall screen at the National Institute of Education
+
+  - date: 2024-12-05
+    title: AI Essences, Opportunities and Latest Advancements
+    host: Shanghai University
+    format: Talk
+    topics: [China and global, Business and industry]
+    summary: How AI is changing industry, with a focus on intelligent manufacturing, robotics and automated systems.
+    folder: 2024-12-05 AI Essences, Opportunities and Latest Advancements, Shanghai University
+
+  - date: 2024-11-23
+    title: "AI Essences and Global Opportunities: Harnessing Chinese AI Technologies"
+    host: Nanyang Business School
+    audience: Beijing
+    format: Talk
+    topics: [China and global, Business and industry]
+    summary: China's advances in face recognition, computer vision and robotics, and the global opportunities they open.
+    folder: 2024-11-23 Harnessing Chinese AI Technologies [Beijing], Nanyang Business School
+
+  - date: 2024-09-02
+    title: "AI Essences and Opportunities: Transferring Leading Chinese AI Technology Abroad"
+    host: Nanyang Business School
+    audience: EMBA
+    format: Talk
+    topics: [China and global, Business and industry]
+    summary: How machine intelligence mirrors human cognition, and where Chinese AI companies can grow overseas.
+    folder: 2024-09-02 AI Essences and Opportunities [EMBA], Nanyang Business School
+    feature: sn001.jpg
+    alt: Sam speaking with a microphone in a wood-panelled lecture theatre
+
+  - date: 2024-06-04
+    title: "Integrating AI into Higher Learning: Global University Guidelines and Best Practices"
+    host: PSB Academy
+    audience: Ghana Ministry of Education and universities
+    format: Talk
+    topics: [Education]
+    summary: Global guidelines and good practice for ethical, fair and effective use of AI in universities.
+    folder: 2024-06-04 Integrating AI into Higher Learning [Ghana Ministry of Education and Universities], PSB Academy
+
+  - date: 2024-04-29
+    title: "Generative AI in Education: Global University Guidelines and Best Practices"
+    host: Nanyang Business School
+    format: Talk
+    topics: [Education, Generative AI]
+    summary: What leading universities allow and advise, how to prevent AI plagiarism, and a first-hand account of using generative AI in teaching.
+    folder: 2024-04-29 Generative AI for Education, Nanyang Business School
+
+  - date: 2024-01-26
+    title: "Emerging Frontiers: AI Innovations Reshaping Business Landscape"
+    host: Nanyang Business School
+    format: Talk
+    topics: [Generative AI, Business and industry]
+    summary: Prompt engineering, large multimodal models and the economic impact of generative AI on companies.
+    folder: 2024-01-26 Emerging Frontiers AI Innovations Reshaping Business Landscape, Nanyang Business School
+
+  - date: 2023-12-23
+    title: "Frontiers, Trends, and Future of Artificial Intelligence: A Comparison of Opportunities between the West and China"
+    host: Shanghai University
+    audience: AI Alumni Association inauguration
+    format: Talk
+    topics: [China and global]
+    summary: AI policy, research, business environment and intellectual property, compared between the West and China.
+    folder: 2023-12-23 A Comparison of AI Opportunities between the West and China [AI Alumni Association Inauguration], Shanghai University
+
+  - date: 2023-10-20
+    title: "Unlocking the Creative Potential: Embrace the Future of Generative AI"
+    host: National University of Singapore (NUS-ISS)
+    audience: Learning Festival 2023
+    format: Talk
+    topics: [Generative AI]
+    summary: Open-day talk with hands-on prompt practice, given to a full house with people standing.
+    folder: 2023-10-20 Unlocking the Creative Potential, National University of Singapore (NUS)
+    feature: sn001.jpg
+    alt: Sam on his feet between two projector screens, seen from the back of a full classroom
+
+  - date: 2023-10-19
+    title: Unveiling the Power of AI Reasoning Systems and the Future of AI
+    host: JTC
+    audience: JTC Learning Festival
+    format: Talk
+    topics: [Business and industry]
+    summary: How reasoning systems can predict staffing needs and redeploy resources in real time, with hands-on exercises.
+    folder: 2023-10-19 Unveiling the Power of AI Reasoning Systems,  JTC Learning Festival, Jurong Town Council
+
+  - date: 2023-10-04
+    title: "Unlocking the Creative Potential: Generative AI Workshop"
+    host: Institute of Technical Education (ITE)
+    format: Workshop
+    topics: [Generative AI, Education]
+    summary: Students worked in groups to make a short storytelling video with AI-generated art, music and narration.
+    folder: 2023-10-04 Generative AI Workshop, Institute of Technical Education
+    links:
+      - { label: Workshop guide, url: "https://telescopeuser.github.io/Unlocking-the-Creative-Potential/" }
+
+  - date: 2023-09-20
+    title: "The Future of Content Creation: Embracing AI-Generated Content"
+    host: Infineon Singapore
+    format: Talk
+    topics: [Generative AI, Business and industry]
+    summary: What AI-generated content means for the semiconductor industry, from efficiency to personalisation.
+    folder: 2023-09-20 The Future of Content Creation [Semiconductor Industry], Infineon Singapore
+
+  - date: 2023-09-09
+    title: Get Your IT Masters at Singapore & Asia's No. 1 University
+    host: National University of Singapore (NUS-ISS)
+    audience: HeadHunt Postgraduate Fair
+    format: Talk
+    topics: [Education]
+    summary: Graduate programmes in AI, data analytics and software engineering for working professionals.
+    folder: 2023-09-09 Get Your IT Masters at Singapore & Asia No1 University [HeadHunt Postgraduate Fair], National University of Singapore (NUS)
+
+  - date: 2023-08-04
+    title: Asia Design-to-Make Skills Competition
+    host: Institute of Technical Education (ITE)
+    format: Judging panel
+    topics: [Judging]
+    summary: One of three judges of student designs on the theme "Inclusive Workforce for a Sustainable Economy".
+    folder: 2023-08-04 Asia Design-to-Make Skills Competition [Judging Panel], Institute of Technical Education
+
+  - date: 2022-08-28
+    title: Assistive Technology Makeathon 2022
+    host: Institute of Technical Education (ITE)
+    format: Judging panel
+    topics: [Judging]
+    summary: Judged student-built assistive devices that help people with disabilities live more independently.
+    folder: 2022-08-28 Assistive Technology Makeathon [Judging Panel], Institute of Technical Education
+
+  - date: 2022-08-17
+    title: "AI in Finance: An Ensembling Architecture for Forex Trading"
+    host: National University of Singapore (NUS-ISS)
+    audience: Learning Festival 2022
+    format: Moderator
+    topics: [Business and industry]
+    summary: Moderated a talk by the project team I supervised, on combining machine learning and genetic algorithms for forex trading.
+    folder: 2022-08-17 An Ensembling Architecture for Forex Trading, Facilitator, Learning Festival, National University of Singapore (NUS)
+    links:
+      - { label: Read the team's paper, url: "https://www.mdpi.com/2674-1032/1/2/8" }
+
+  - date: 2022-03-03
+    title: Hybrid Teaching Mode across Time Zones
+    host: National University of Singapore (NUS-ISS)
+    format: Talk
+    topics: [Education]
+    summary: Practical ways to teach in-person and remote students together, with several cameras, microphones and a Zoom monitor.
+    folder: 2022-03-03 Hybrid Teaching Mode across Time Zones, National University of Singapore (NUS)
+
+  - date: 2021-09-10
+    title: Assistive Technology Makeathon 2021
+    host: Institute of Technical Education (ITE)
+    format: Judging panel
+    topics: [Judging]
+    summary: One of three judges of assistive technology designed by students from across Asia.
+    folder: 2021-09-10 Assistive Technology Makeathon [Judging Panel], Institute of Technical Education
+
+  - date: 2021-01-28
+    title: Advances in Business Automation
+    host: Government Technology Agency (GovTech) Singapore
+    format: Talk
+    topics: [Business and industry]
+    summary: Hard and soft automation compared, the new jobs they create, and how to apply AI to a business problem.
+    folder: 2021-01-28 Advances in Business Automation, Government Technology Agency (GovTech) Singapore
+
+  - date: 2020-10-04
+    title: "Digitalization Talk: Academia and Industry on AI"
+    host: Infineon Singapore
+    format: Talk
+    topics: [Business and industry]
+    summary: From human to machine intelligence, for 240 Infineon staff, alongside the company's own AI work.
+    folder: 2020-10-04 Talk Digitalization Academia and Industry on AI, Infineon Singapore
+
+  - date: 2020-08-11
+    title: From Human Intelligence to Machine Intelligence
+    host: National University of Singapore (NUS-ISS)
+    audience: Learning Festival 2020, live stream
+    format: Talk
+    topics: [Education]
+    summary: How perception, learning and reasoning work in people, and how machines came to do the same.
+    folder: 2020-08-11 From Human Intelligence to Machine Intelligence, Learning Festival, National University of Singapore (NUS)
+    links:
+      - { label: Watch the recording, url: "https://youtu.be/HQUxSi52Ujk" }
+
+  - date: 2020-06-08
+    title: Artificial Intelligence for IT & ITES Industry
+    host: LICT, Bangladesh Computer Council
+    audience: with the Singapore e-Government Leadership Centre
+    format: Talk
+    topics: [Business and industry, China and global]
+    summary: Intelligent process automation for Bangladesh's technology start-ups, with cloud AI tools and worked examples.
+    folder: 2020-06-08 Artificial Intelligence for IT & ITES Industry, Singapore e-Government Leadership Centre, LICT, Bangladesh Computer Council
+
+teaching:
+  philosophy: Cultivating problem-solving through pedagogy-driven learning, fostering innovation and critical thinking within higher education institutions.
+  note: Topics and durations can be adapted to your needs.
+
+# Each course needs: title, group, hours (lecture; the optional lab is the same length), summary, topics.
+# Optional: folder (the folder name inside Courses/), videos.
+courses:
+  - title: AI for Accounting and Finance
+    group: AI for business
+    hours: 12
+    summary: Automate decisions, data management and analytics in accounting and finance with cloud and machine-learning tools.
+    topics: [Data science, Machine learning, Cloud computing, Predictive analytics, Web3, Generative AI, Decentralised applications]
+    folder: AI for Accounting and Finance
+  - title: Generative AI for Business Innovation
+    group: AI for business
+    hours: 4
+    summary: Use online AI services to generate text, images and audio that support real business decisions.
+    topics: [Industry applications, Content creation, AI services and APIs, Image generation, Text generation]
+  - title: Intelligent Process Automation for Business
+    group: AI for business
+    hours: 8
+    summary: Automate repetitive desktop and web tasks with intelligent agents, speech recognition and cloud AI.
+    topics: [Process automation, Speech recognition, Sentiment analysis, Face detection, Desktop and web automation]
+  - title: AI for Sustainable Innovation (ideation phase)
+    group: AI for business
+    hours: 8
+    summary: Apply AI to energy efficiency, waste reduction and sustainable agriculture.
+    topics: [Generative AI, Sustainability, Climate monitoring, Green technology, Resource conservation, Emissions reduction]
+
+  - title: Machine Learning for Business Success
+    group: Machine learning
+    hours: 12
+    summary: Build, evaluate and deploy classification, regression and clustering models in Python.
+    topics: [Python, scikit-learn, Classification, Regression, Clustering, Model evaluation]
+  - title: Deep Learning for Business Success
+    group: Machine learning
+    hours: 12
+    summary: Build and optimise neural networks for classification, regression and image recognition.
+    topics: [Neural networks, TensorFlow, PyTorch, Keras, Image recognition, Model optimisation]
+  - title: Demystify Artificial Neural Networks, without Coding
+    group: Machine learning
+    hours: 8
+    summary: Experiment with neural networks in visual tools, with no programming needed.
+    topics: [Graphical tools, Network training, Pattern recognition, Data classification, Model performance]
+  - title: Genetic Algorithms for Business Optimisation
+    group: Machine learning
+    hours: 4
+    summary: Solve logistics and design problems with selection, crossover and mutation.
+    topics: [Evolutionary algorithms, Crossover, Mutation, Heuristic search, Fitness functions]
+
+  - title: AI-Driven Logical Reasoning
+    group: Language, knowledge and reasoning
+    hours: 12
+    summary: Build systems that represent knowledge, draw inferences and handle complex business logic.
+    topics: [Machine reasoning, Knowledge representation, Inference, Decision-making models]
+  - title: Natural Language Processing for Business
+    group: Language, knowledge and reasoning
+    hours: 8
+    summary: Analyse business text with sentiment analysis, topic modelling and entity recognition.
+    topics: [Python, spaCy, Text analytics, Topic modelling, Named entity recognition]
+  - title: Knowledge Graphs for Business Insights
+    group: Language, knowledge and reasoning
+    hours: 4
+    summary: Link data in a Neo4j graph database and use it for strategy and analytics.
+    topics: [Neo4j, Graph algorithms, Data linkage, Knowledge representation]
+  - title: Automatic Speech Recognition
+    group: Language, knowledge and reasoning
+    hours: 4
+    summary: Design speech-to-text systems in Python for customer service, data entry and accessibility.
+    topics: [Python, Speech-to-text, Text-to-speech, Acoustic modelling, APIs]
+    folder: Automatic Speech Recognition
+    videos: [vd001.mp4, vd002.mp4, vd003.mp4]
+  - title: Fuzzy Logic & Decision Systems
+    group: Language, knowledge and reasoning
+    hours: 4
+    summary: Make sound decisions with uncertain or ambiguous data.
+    topics: [Fuzzy sets, Fuzzy inference systems, Uncertainty management, Computational intelligence]
+
+  - title: Develop and Design Databases for Business Growth
+    group: Data and statistics
+    hours: 12
+    summary: Design and manage SQL and NoSQL databases, including governance and ethical data handling.
+    topics: [SQL, NoSQL, Data modelling, Data governance, Hadoop, MySQL, MongoDB]
+    folder: Develop and Design Databases for Business Growth
+  - title: Predictive Modelling using Orange, Python or R
+    group: Data and statistics
+    hours: 12
+    summary: Forecast trends and spot anomalies in business data, taught in the tool that suits the class.
+    topics: [Orange, Python, R, Forecasting, Anomaly detection, Statistical modelling]
+  - title: Statistics and Analysis for Business Decisions
+    group: Data and statistics
+    hours: 12
+    summary: Probability, hypothesis testing, regression and simulation, with hands-on work in R.
+    topics: [R, Probability, Hypothesis testing, Regression, Simulation, Confidence intervals]
+    folder: Statistics and Analysis for Business Decisions
+  - title: Statistics and Analysis for Business Decisions (bootcamp)
+    group: Data and statistics
+    hours: 8
+    summary: A short, practical start in descriptive analysis and data visualisation with R.
+    topics: [R, Data visualisation, Descriptive analysis]
+
+# Newest first. Source: NTU academic profile. Add "years" once confirmed.
+experience:
+  - role: Senior Lecturer
+    place: Nanyang Business School, NTU Singapore
+    text: Applied artificial intelligence, in the Division of Information Technology & Operations Management.
+  - role: Lecturer
+    place: National University of Singapore (NUS)
+    text: Developed and managed graduate courses in software agents, machine reasoning, statistics and intelligent process automation.
+  - role: Instructor and Co-founder
+    place: Kudos Data Pte Ltd
+    text: Training and consulting in artificial intelligence and machine learning.
+  - role: Data Scientist
+    place: Yokogawa Engineering Asia
+    text: Data-driven solutions for industrial automation.
+  - role: Assistant Project Manager
+    place: Barclays PLC
+  - role: Software Engineer
+    place: Housing & Development Board (HDB), Singapore, and Citibank, Shanghai
+
+education:
+  - award: Master of Technology in Knowledge Engineering
+    place: National University of Singapore
+  - award: Bachelor of Engineering in Electronic Information Engineering
+    place: Shanghai University
+
+projects:
+  - name: AI chatbots for WeChat
+    text: A free, open-source workshop series on adding cloud machine-learning services to a WeChat chatbot, with video lessons.
+    link: Code and lessons
+    url: https://github.com/telescopeuser/workshop_blog
+  - name: Easy Shopping
+    text: A voice assistant that helps people with visual impairment to shop. It looks at a photo of the goods and reads the details aloud.
+    link: Code
+    url: https://github.com/telescopeuser/easy-shopping-skill
+  - name: Machine learning for forex trading
+    text: A master's team project I supervised at NUS. The team combined several models with genetic algorithms and published the work in the journal FinTech.
+    link: Read the team's paper
+    url: https://www.mdpi.com/2674-1032/1/2/8
+  - name: Generative AI storytelling workshop
+    text: A one-hour, step-by-step guide for student groups to make a short video with AI tools.
+    link: Workshop guide
+    url: https://telescopeuser.github.io/Unlocking-the-Creative-Potential/
+  - name: Study of autism spectrum disorder
+    text: Open data analysis of autism spectrum disorder, with models in R, Excel and Orange.
+    link: Data and models
+    url: https://github.com/dd-consulting/DDC-ASD
+
+contact:
+  title: Let's work together
+  text: For a talk, a course, consulting or a research idea, message me on LinkedIn.

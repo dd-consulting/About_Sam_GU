@@ -1,0 +1,57 @@
+{%- assign bio = site.data.bio -%}
+{%- assign p = bio.profile -%}
+{%- assign home = '/' | relative_url -%}
+<!doctype html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- assign entry = nil -%}
+{%- assign parts = page.path | split: '/' -%}
+{%- if parts[0] == 'Talks' -%}{%- assign entry = bio.talks | where: 'folder', parts[1] | first -%}{%- endif -%}
+{%- if parts[0] == 'Courses' -%}{%- assign entry = bio.courses | where: 'folder', parts[1] | first -%}{%- endif -%}
+{%- capture title -%}{%- if entry -%}{{ entry.title }} | {{ p.name }}{%- elsif parts[0] == 'Courses' -%}Courses | {{ p.name }}{%- else -%}{{ p.name }} | {{ p.role }}{%- endif -%}{%- endcapture -%}
+{%- assign desc = entry.summary | default: p.description -%}
+<title>{{ title | escape }}</title>
+<meta name="description" content="{{ desc | strip | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="{% if entry %}article{% else %}profile{% endif %}">
+<meta property="og:title" content="{{ title | escape }}">
+<meta property="og:description" content="{{ desc | strip | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/share.jpg' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ p.name }}, {{ p.role }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f3d4c">
+<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="{{ home }}">{{ p.name }}</a>
+  <nav aria-label="Sections">
+    {%- if bio.expertise.size > 0 %}<a href="{{ home }}#expertise">Expertise</a>{% endif %}
+    {%- if bio.research %}<a href="{{ home }}#research">Research</a>{% endif %}
+    {%- if bio.talks.size > 0 %}<a href="{{ home }}#talks">Talks</a>{% endif %}
+    {%- if bio.courses.size > 0 %}<a href="{{ home }}#teaching">Teaching</a>{% endif %}
+    {%- if bio.experience.size > 0 %}<a href="{{ home }}#experience">Experience</a>{% endif %}
+    {%- if bio.projects.size > 0 %}<a href="{{ home }}#projects">Projects</a>{% endif %}
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>{{ bio.contact.title | replace: "'", "’" }}</h2>
+    <p>{{ bio.contact.text }}</p>
+    <p class="links">{% for l in p.links %}<a{% if l.main %} class="main"{% endif %} href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+    <p class="small">{{ p.name }}. Updated {{ site.time | date: '%B %Y' }}.</p>
+  </div>
+</footer>
+</body>
+</html>

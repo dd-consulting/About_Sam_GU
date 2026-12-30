@@ -1,0 +1,7 @@
+{%- if include.pics %}
+<div class="pics">
+{%- for x in include.pics %}
+  <a href="{{ x.file | uri_escape }}"><img src="{{ x.small | relative_url }}" width="{{ x.w }}" height="{{ x.h }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" alt="{{ include.alt | escape }}, picture {{ forloop.index }} of {{ include.pics.size }}"></a>
+{%- endfor %}
+</div>
+{%- endif %}

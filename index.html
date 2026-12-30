@@ -1,0 +1,160 @@
+---
+layout: base
+---
+{%- assign bio = site.data.bio -%}
+{%- assign p = bio.profile -%}
+<section class="hero">
+  <div class="wrap">
+    <div class="who">
+      <h1>{{ p.name }} <span lang="zh-Hans">{{ p.name_zh }}</span></h1>
+      <p class="role"><strong>{{ p.role }}</strong><br>{{ p.unit | replace: '&', '&amp;' }}<br>{{ p.school }}</p>
+      <p class="lead">{{ p.headline }}</p>
+      <p>{{ p.intro }}</p>
+      <p class="links">{% for l in p.links %}<a{% if l.main %} class="main"{% endif %} href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+    </div>
+    <img src="{{ '/assets/portrait-800.webp' | relative_url }}" srcset="{{ '/assets/portrait-400.webp' | relative_url }} 400w, {{ '/assets/portrait-800.webp' | relative_url }} 800w" sizes="(max-width: 760px) 60vw, 400px" width="800" height="1000" alt="Portrait of {{ p.name }}" fetchpriority="high">
+  </div>
+</section>
+
+<section id="expertise"><div class="wrap">
+  <h2>Expertise</h2>
+  <div class="areas">
+  {%- for e in bio.expertise %}
+    <div><h3>{{ e.area }}</h3><ul>{% for s in e.skills %}<li>{{ s }}</li>{% endfor %}</ul></div>
+  {%- endfor %}
+  </div>
+</div></section>
+
+{%- assign r = bio.research %}
+<section id="research" class="tint"><div class="wrap">
+  <h2>Research and collaboration</h2>
+  <p class="lead">{{ r.intro }}</p>
+  <dl class="themes">
+  {%- for a in r.areas %}
+    <div><dt>{{ a.name }}</dt><dd>{{ a.text }}</dd></div>
+  {%- endfor %}
+  </dl>
+  <div class="two">
+    <div><h3>What I bring</h3><ul class="plain">{% for b in r.bring %}<li>{{ b }}</li>{% endfor %}</ul></div>
+    <div><h3>What I am open to</h3><p>{{ r.open_to }}</p>
+    {%- if r.publications.size > 0 %}
+    <h3>Publication{% if r.publications.size > 1 %}s{% endif %}</h3>
+    {%- for x in r.publications %}<p><a href="{{ x.url }}">{{ x.title }}</a><br><span class="small">{{ x.detail }}</span></p>{% endfor %}
+    {%- endif %}</div>
+  </div>
+</div></section>
+
+{%- assign talks = bio.talks | sort: 'date' | reverse %}
+{%- assign oldest = talks | last %}
+{%- assign topics = '' | split: '' %}
+{%- for t in talks %}{% assign topics = topics | concat: t.topics %}{% endfor %}
+{%- assign topics = topics | uniq | sort %}
+<section id="talks"><div class="wrap">
+  <h2>Invited talks</h2>
+  <p class="lead">{{ talks.size }} talks, workshops and judging panels since {{ oldest.date | date: '%Y' }}. Topics and length can be adapted to your audience.</p>
+  <div class="features">
+  {%- assign shown = 0 %}
+  {%- for t in talks %}{% if t.feature and shown < 3 %}{% assign shown = shown | plus: 1 %}
+    {%- assign key = 'Talks/' | append: t.folder %}
+    {%- assign img = site.data.photos[key] | where: 'file', t.feature | first %}
+    <a href="{{ '/Talks/' | append: t.folder | append: '/' | relative_url | uri_escape | escape }}">
+      <img src="{{ img.small | relative_url }}" alt="{{ t.alt | escape }}" width="{{ img.w }}" height="{{ img.h }}" loading="lazy">
+      <strong>{{ t.title | replace: "'", "’" | escape }}</strong><span>{{ t.host }}, {{ t.date | date: '%b %Y' }}</span>
+    </a>
+  {%- endif %}{% endfor %}
+  </div>
+  <div class="filter" role="group" aria-label="Filter talks by topic" hidden>
+    <button type="button" data-t="" aria-pressed="true">All</button>
+    {%- for t in topics %}<button type="button" data-t="{{ t | escape }}" aria-pressed="false">{{ t }}</button>{% endfor %}
+  </div>
+  <p class="small count" role="status" hidden></p>
+  <ol class="talks">
+  {%- for t in talks %}
+    <li data-t="|{{ t.topics | join: '|' | escape }}|">
+      <time datetime="{{ t.date | date: '%Y-%m-%d' }}">{{ t.date | date: '%b %Y' }}</time>
+      <div>
+        <h3>{% if t.folder %}<a href="{{ '/Talks/' | append: t.folder | append: '/' | relative_url | uri_escape | escape }}">{{ t.title | replace: "'", "’" | escape }}</a>{% else %}{{ t.title | replace: "'", "’" | escape }}{% endif %}</h3>
+        <p>{{ t.summary | replace: "'", "’" | escape }}{% for l in t.links %} <a href="{{ l.url }}">{{ l.label | replace: "'", "’" }}</a>{% endfor %}</p>
+      </div>
+      <p class="where"><strong>{{ t.host }}</strong>{% if t.audience %}<span>{{ t.audience }}</span>{% endif %}<span>{{ t.format }}</span></p>
+    </li>
+  {%- endfor %}
+  </ol>
+  <button type="button" class="more" hidden>Show all {{ talks.size }}</button>
+</div></section>
+
+<section id="teaching" class="tint"><div class="wrap">
+  <h2>Teaching</h2>
+  <blockquote><p>{{ bio.teaching.philosophy }}</p></blockquote>
+  <p>{{ bio.teaching.note }}</p>
+  {%- assign groups = bio.courses | map: 'group' | uniq %}
+  <div class="courses">
+  {%- for g in groups %}
+    <div><h3>{{ g }}</h3>
+    {%- assign list = bio.courses | where: 'group', g %}
+    {%- for c in list %}
+      <details><summary><span>{{ c.title | escape }}</span><span class="hours">{{ c.hours }} hours</span></summary>
+        <p>{{ c.summary }}</p>
+        <p class="small">{{ c.topics | join: ', ' }}.</p>
+        <p class="small">{{ c.hours }} hours of lectures, plus an optional {{ c.hours }}-hour lab.{% if c.folder %} <a href="{{ '/Courses/' | append: c.folder | append: '/' | relative_url | uri_escape | escape }}">See course photos</a>{% endif %}</p>
+      </details>
+    {%- endfor %}</div>
+  {%- endfor %}
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="cv">
+    <ol>
+    {%- for e in bio.experience %}
+      <li><h3>{{ e.role }}</h3><p>{{ e.place | escape }}{% if e.years %}, {{ e.years }}{% endif %}</p>{% if e.text %}<p class="small">{{ e.text | replace: "'", "’" | escape }}</p>{% endif %}</li>
+    {%- endfor %}
+    </ol>
+    <div><h3 class="sub">Education</h3>
+    {%- for e in bio.education %}
+      <p><strong>{{ e.award }}</strong><br>{{ e.place }}</p>
+    {%- endfor %}</div>
+  </div>
+</div></section>
+
+<section id="projects" class="tint"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="projects">
+  {%- for x in bio.projects %}
+    <div><h3>{{ x.name }}</h3><p>{{ x.text | replace: "'", "’" }}</p><p><a href="{{ x.url }}">{{ x.link | replace: "'", "’" }}</a></p></div>
+  {%- endfor %}
+  </div>
+</div></section>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"GU Zhan","alternateName":["Sam GU",{{ p.name_zh | jsonify }}],"jobTitle":{{ p.role | jsonify }},"worksFor":{"@type":"CollegeOrUniversity","name":"Nanyang Business School, Nanyang Technological University"},"url":{{ '/' | absolute_url | jsonify }},"image":{{ '/assets/share.jpg' | absolute_url | jsonify }},"sameAs":{{ p.links | map: 'url' | jsonify }}}
+</script>
+<script>
+{
+  // Without this script every talk is simply listed.
+  const FIRST = 8;
+  const box = document.querySelector('.filter'), more = document.querySelector('.more'), count = document.querySelector('.count');
+  const rows = [...document.querySelectorAll('.talks li')];
+  let topic = '', all = false;
+  const draw = () => {
+    const hits = rows.filter(r => !topic || r.dataset.t.includes('|' + topic + '|'));
+    rows.forEach(r => r.hidden = true);
+    const show = all || topic ? hits : hits.slice(0, FIRST);
+    show.forEach(r => r.hidden = false);
+    more.hidden = show.length === hits.length;
+    count.textContent = `Showing ${show.length} of ${rows.length}`;
+  };
+  box.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    topic = b.dataset.t;
+    box.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    draw();
+  });
+  more.addEventListener('click', () => { all = true; const next = rows[FIRST]; draw(); next.querySelector('a')?.focus({ preventScroll: true }); });
+  addEventListener('beforeprint', () => rows.forEach(r => r.hidden = false));
+  addEventListener('afterprint', draw);
+  box.hidden = count.hidden = false;
+  draw();
+}
+</script>
