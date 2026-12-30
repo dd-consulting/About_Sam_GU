@@ -98,8 +98,8 @@ for old in (ROOT / "assets/img").rglob("*.webp"):
 p = bio["profile"]
 src = ROOT / p["photo"]
 portrait = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
-portrait = ImageOps.fit(portrait, (800, 1000), Image.LANCZOS, centering=(0.5, 0.35))
-for w in (400, 800):
+portrait = ImageOps.fit(portrait, (1200, 1500), Image.LANCZOS, centering=(0.5, 0.35))
+for w in (400, 800, 1200):
     save(portrait, ROOT / f"assets/portrait-{w}.webp", w)
 
 

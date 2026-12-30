@@ -12,7 +12,7 @@ layout: base
       <p>{{ p.intro }}</p>
       <p class="links">{% for l in p.links %}<a{% if l.main %} class="main"{% endif %} href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
     </div>
-    <img src="{{ '/assets/portrait-800.webp' | relative_url }}" srcset="{{ '/assets/portrait-400.webp' | relative_url }} 400w, {{ '/assets/portrait-800.webp' | relative_url }} 800w" sizes="(max-width: 760px) 60vw, 400px" width="800" height="1000" alt="Portrait of {{ p.name }}" fetchpriority="high">
+    <img src="{{ '/assets/portrait-800.webp' | relative_url }}" srcset="{{ '/assets/portrait-400.webp' | relative_url }} 400w, {{ '/assets/portrait-800.webp' | relative_url }} 800w, {{ '/assets/portrait-1200.webp' | relative_url }} 1200w" sizes="(max-width: 760px) 53vw, 29vw" width="800" height="1000" alt="Portrait of {{ p.name }}" fetchpriority="high">
   </div>
 </section>
 
@@ -36,11 +36,11 @@ layout: base
   </dl>
   <div class="two">
     <div><h3>What I bring</h3><ul class="plain">{% for b in r.bring %}<li>{{ b }}</li>{% endfor %}</ul></div>
-    <div><h3>What I am open to</h3><p>{{ r.open_to }}</p>
+    <div><h3>What I am open to</h3><p>{{ r.open_to }}</p></div>
     {%- if r.publications.size > 0 %}
-    <h3>Publication{% if r.publications.size > 1 %}s{% endif %}</h3>
-    {%- for x in r.publications %}<p><a href="{{ x.url }}">{{ x.title }}</a><br><span class="small">{{ x.detail }}</span></p>{% endfor %}
-    {%- endif %}</div>
+    <div><h3>Publication{% if r.publications.size > 1 %}s{% endif %}</h3>
+    {%- for x in r.publications %}<p><a href="{{ x.url }}">{{ x.title }}</a><br><span class="small">{{ x.detail }}</span></p>{% endfor %}</div>
+    {%- endif %}
   </div>
 </div></section>
 

@@ -17,10 +17,12 @@ layout: base
   <h1>{{ t.title | replace: "'", "’" | escape }}</h1>
   <p class="lead">{{ t.format }}, {{ t.host }}{% if t.audience %} ({{ t.audience }}){% endif %}, {{ t.date | date: '%-d %B %Y' }}</p>
   {%- if t.links %}<p class="links">{% for l in t.links %}<a class="main" href="{{ l.url }}">{{ l.label | replace: "'", "’" }}</a>{% endfor %}</p>{% endif %}
+  <div class="body">
   {%- include pictures.html pics=pics alt=t.title %}
   <div class="text">
   {%- assign bits = content | split: '<img ' -%}
   {%- for b in bits -%}{%- if forloop.first -%}{{ b }}{%- else -%}{%- assign tag = b | split: '/>' | first | append: '/>' -%}{{ b | remove_first: tag }}{%- endif -%}{%- endfor -%}
+  </div>
   </div>
 {%- elsif parts.size > 2 -%}
   {%- assign c = bio.courses | where: 'folder', parts[1] | first %}
